@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hello there, I am Oluwadara 👋
 
-<!--
-**oluwadara03/oluwadara03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a 2026 Graduate of Computer Science (Software Engineering Stream) based in Ontario, Canada. I make software projects focused on software development, testing/QA, backend systems, data analysis, and AI. Currently, I am learning more about data structures, APIs, full-stack development, data analysis, and emerging technologies.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured Projects
+
+- **Firefighting Drone Swarm Simulator**  
+Built a multi-threaded Java system using UDP for real-time drone coordination and mission management.
+
+- **Library Management System**  
+Create a full-stack Node.js library application with a REST API and comprehensive Cypress end-to-end tests.
+
+- **Course Registration Redesign Usability Study**  
+Redesigned a interface in Figma, ran a usability study, and analyzed task efficiency & cognitive load using Python/Pandas/SciPy.
+
+---
+
+## 🧰 Tech  
+- **Languages:** Python, Java, C/C++, JavaScript, SQL  
+- **Frameworks & Libraries:** Node.js, PyTorch, Pandas  
+- **Tools & Others:** Git, Linux
