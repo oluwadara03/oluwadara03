@@ -4,7 +4,7 @@ I am a 2026 Graduate of Computer Science (Software Engineering Stream) based in 
 
 ---
 
-## 🚀 Featured Projects
+## ⭐ Featured Projects
 
 - **Firefighting Drone Swarm Simulator**  
 Built a multi-threaded Java system using UDP for real-time drone coordination and mission management.
