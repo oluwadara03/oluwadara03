@@ -17,7 +17,8 @@ Redesigned a interface in Figma, ran a usability study, and analyzed task effici
 
 ---
 
-## 🧰 Tech  
-- **Languages:** Python, Java, C/C++, JavaScript, SQL  
-- **Frameworks & Libraries:** Node.js, PyTorch, Pandas  
-- **Tools & Others:** Git, Linux
+## 🖥️ Tech  
+- **Languages:** Python, JavaScript, Java, C/C++, SQL, HTML/CSS  
+- **Frameworks & Libraries:** Node.js, Express, PyTorch, Pandas, Matplotlib, Gym, PyGame  
+- **Databases:** PostgreSQL, SQLite  
+- **Tools & Technologies:** Git, Linux, Cypress, JUnit, Figma  
