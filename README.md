@@ -1,6 +1,6 @@
 ## About Me
 
-I am a 2026 Graduate of Computer Science (Software Engineering Stream). My projects are focused on software development, testing/QA, backend systems, data analysis, and AI. Currently, I am learning more about data structures, APIs, full-stack development, data analysis, and emerging technologies.
+My projects are focused on software development, testing/QA, backend systems, data analysis, and AI. Currently, I am learning more about data structures, machine learning, full-stack development, data analysis, and emerging technologies.
 
 ---
 
