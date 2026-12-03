@@ -5,13 +5,19 @@ My projects are focused on software development, testing/QA, backend systems, da
 ---
 
 ## ⭐ Featured Projects
-- Machine Learning NFL Prediction Dashboard (2026)
 - Firefighting Drone Swarm Simulator (2026)
 - Full-Stack Library Management System (2025)
 - Reinforcement Learning Pac-Man Agent (2025)
 - Real-Time Insulin Pump Simulator (2025)
 - Carleton Course Registration Usability Study (2025)
 - Fitness Club Management System (2024)
+
+---
+
+## 📚 Other Projects
+
+- Machine Learning NFL Prediction Dashboard (2026)
+- ROS 2 Robot Control (2026)
 
 ---
 
