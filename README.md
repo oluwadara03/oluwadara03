@@ -5,6 +5,7 @@ My projects are focused on software development, testing/QA, backend systems, da
 ---
 
 ## ⭐ Featured Projects
+- Machine Learning NFL Prediction Dashboard (2026)
 - Firefighting Drone Swarm Simulator (2026)
 - Full-Stack Library Management System (2025)
 - Reinforcement Learning Pac-Man Agent (2025)
